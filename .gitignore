@@ -9,3 +9,12 @@ data/assistant.db*
 data/interactions.jsonl
 data/chats.json
 *.pyc
+
+# Node & Frontend dependencies
+node_modules/
+**/node_modules/
+dist/
+build/
+.cache/
+*.log
+
